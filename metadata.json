@@ -1,0 +1,6 @@
+{
+  "name": "ÉLORE — The Art of Skin",
+  "description": "Discover ÉLORE, a contemporary Indian luxury skincare house offering considered formulations and thoughtful everyday rituals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
